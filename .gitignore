@@ -1,0 +1,25 @@
+# Rust & Wasm build outputs
+/target
+/dist
+
+# Generated Tailwind CSS bundle
+/src/styles/output.css
+
+# Node dependencies & logs
+/node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
